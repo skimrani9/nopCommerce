@@ -1,0 +1,81 @@
+{
+  "coverageRoot": "coverage-sessions",
+  "repoRoot": "../..",
+  "solutionFilter": "src/NopCommerce.sln",
+  "webProject": "src/Presentation/Nop.Web/Nop.Web.csproj",
+  "readinessUrl": "http://localhost:5000",
+  "storeBaseUrl": "http://localhost:5000",
+  "readinessTimeoutSeconds": 300,
+  "buildConfiguration": "Debug",
+  "hostUrl": "http://127.0.0.1:5055",
+  "dotnetCoveragePath": "",
+  "collection": {
+    "provider": "dotnet-coverage",
+    "outputFormat": "cobertura",
+    "fullStackOutputFile": "services/full-stack.cobertura.xml",
+    "resetCountersAfterSnapshot": true
+  },
+  "drain": {
+    "mode": "fixed",
+    "fixedSeconds": 3,
+    "maxWaitSeconds": 30,
+    "pollIntervalMs": 250
+  },
+  "phase2": {
+    "apiBaseUrl": "http://127.0.0.1:5055",
+    "failOnMissingTcEnd": true
+  },
+  "phase3": {
+    "autoMapOnStop": false,
+    "symbolIndexPath": "Data/symbol-index/symbol-index.json"
+  },
+  "services": [
+    {
+      "name": "nop-web",
+      "projectPath": "src/Presentation/Nop.Web/Nop.Web.csproj",
+      "artifactProjectName": "Nop.Web",
+      "required": true
+    },
+    {
+      "name": "nop-web-framework",
+      "projectPath": "src/Presentation/Nop.Web.Framework/Nop.Web.Framework.csproj",
+      "artifactProjectName": "Nop.Web.Framework",
+      "required": true
+    },
+    {
+      "name": "nop-services",
+      "projectPath": "src/Libraries/Nop.Services/Nop.Services.csproj",
+      "artifactProjectName": "Nop.Services",
+      "required": true
+    },
+    {
+      "name": "nop-data",
+      "projectPath": "src/Libraries/Nop.Data/Nop.Data.csproj",
+      "artifactProjectName": "Nop.Data",
+      "required": false
+    },
+    {
+      "name": "nop-core",
+      "projectPath": "src/Libraries/Nop.Core/Nop.Core.csproj",
+      "artifactProjectName": "Nop.Core",
+      "required": false
+    }
+  ],
+  "domainFilters": [
+    { "testCasePrefix": "TC-NC-T29", "services": ["nop-web", "nop-services"], "businessModule": "Admin Login & Security" },
+    { "testCasePrefix": "TC-NC-T30", "services": ["nop-web", "nop-web-framework"], "businessModule": "Admin Dashboard" },
+    { "testCasePrefix": "TC-NC-T31", "services": ["nop-web", "nop-services"], "businessModule": "Product Management" },
+    { "testCasePrefix": "TC-NC-T32", "services": ["nop-web", "nop-services"], "businessModule": "Category Management" },
+    { "testCasePrefix": "TC-NC-T34", "services": ["nop-web", "nop-services", "nop-data"], "businessModule": "Order Management" },
+    { "testCasePrefix": "TC-NC-T35", "services": ["nop-web", "nop-services"], "businessModule": "Shipment Management" },
+    { "testCasePrefix": "TC-NC-T36", "services": ["nop-web", "nop-services"], "businessModule": "Customer Management" },
+    { "testCasePrefix": "TC-NC-T37", "services": ["nop-web", "nop-services"], "businessModule": "Discount Management" },
+    { "testCasePrefix": "TC-NC-T38", "services": ["nop-web", "nop-services"], "businessModule": "Tax Configuration" },
+    { "testCasePrefix": "TC-NC-T39", "services": ["nop-web", "nop-services"], "businessModule": "Shipping Configuration" },
+    { "testCasePrefix": "TC-NC-T40", "services": ["nop-web", "nop-services"], "businessModule": "Payment Configuration" }
+  ],
+  "defaultDomainFilter": {
+    "services": ["nop-web", "nop-services", "nop-web-framework"],
+    "businessModule": "General"
+  }
+}

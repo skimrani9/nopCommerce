@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <ItemGroup>
+    <ProjectReference Include="..\CoverageSessionManager.Infrastructure\CoverageSessionManager.Infrastructure.csproj" />
+    <ProjectReference Include="..\CoverageSessionManager.Contracts\CoverageSessionManager.Contracts.csproj" />
+  </ItemGroup>
+</Project>

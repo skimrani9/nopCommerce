@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="..\CoverageSessionManager.Core\CoverageSessionManager.Core.csproj" />
+    <ProjectReference Include="..\CoverageSessionManager.Contracts\CoverageSessionManager.Contracts.csproj" />
+  </ItemGroup>
+</Project>
