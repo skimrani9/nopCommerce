@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project>
+  <PropertyGroup>
+    <CollectCoverage>false</CollectCoverage>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(CollectCoverage)' == 'true'">
+    <DebugType>full</DebugType>
+    <DebugSymbols>true</DebugSymbols>
+  </PropertyGroup>
+</Project>
