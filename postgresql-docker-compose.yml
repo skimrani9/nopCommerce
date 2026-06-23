@@ -2,6 +2,7 @@ services:
     nopcommerce_web:
         build: .
         container_name: nopcommerce
+        restart: unless-stopped
         ports:
             - "80:80"
         depends_on:
