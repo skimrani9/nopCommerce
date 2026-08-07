@@ -13,6 +13,7 @@ public partial class DiscountSupportedModelFactory : IDiscountSupportedModelFact
     #region Fields
 
     protected readonly IDiscountService _discountService;
+    protected readonly IDiscountService _discountService;
 
     #endregion
 
@@ -63,6 +64,7 @@ public partial class DiscountSupportedModelFactory : IDiscountSupportedModelFact
         IList<Discount> availableDiscounts, bool ignoreAppliedDiscounts)
         where TModel : IDiscountSupportedModel where TMapping : DiscountMapping
     {
+        ArgumentNullException.ThrowIfNull(model);
         ArgumentNullException.ThrowIfNull(model);
 
         //prepare already applied discounts
