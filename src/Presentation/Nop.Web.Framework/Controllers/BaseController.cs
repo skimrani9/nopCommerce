@@ -89,7 +89,7 @@ public abstract partial class BaseController : Controller
         await eventPublisher.ModelPreparedAsync(model);
         
         //set model
-        ViewData.Model = model;
+        // ViewData.Model = model;
 
         //try to get a view by the name
         var viewResult = razorViewEngine.FindView(actionContext, viewName, false);
