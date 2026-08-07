@@ -16,6 +16,7 @@ public partial interface IStoreMappingSupportedModelFactory
     /// <param name="model">Model</param>
     /// <returns>A task that represents the asynchronous operation</returns>
     Task PrepareModelStoresAsync<TModel>(TModel model) where TModel : IStoreMappingSupportedModel;
+    Task PrepareModelStoresAsync<TModel>(TModel model) where TModel : IStoreMappingSupportedModel;
 
     /// <summary>
     /// Prepare selected and all available stores for the passed model by store mappings
