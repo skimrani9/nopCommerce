@@ -6,10 +6,10 @@
 /// <typeparam name="T"></typeparam>
 public partial class EntityInsertedEvent<T> where T : BaseEntity
 {
-    /// <summary>
-    /// Ctor
-    /// </summary>
-    /// <param name="entity">Entity</param>
+    / <summary>
+    / Ctor
+    / </summary>
+    / <param name="entity">Entity</param>
     public EntityInsertedEvent(T entity)
     {
         Entity = entity;
