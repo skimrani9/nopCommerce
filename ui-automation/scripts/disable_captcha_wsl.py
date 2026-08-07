@@ -108,6 +108,7 @@ def main() -> int:
 
     if wait_for_store():
         print("Store is ready")
+        print("Store is ready to go")
         return 0
 
     print("Store did not become ready in time", file=sys.stderr)
