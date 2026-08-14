@@ -85,10 +85,10 @@ public partial class FluentMigratorMetadataReader : IMetadataReader
     /// <returns>Array of attributes.</returns>
     public MappingAttribute[] GetAttributes(Type type, MemberInfo memberInfo)
     {
-        if (!type.IsSubclassOf(typeof(BaseEntity)))
+        if (!type.IsSubclassOf(typeof(BaseEntity48)))
             return [];
 
-        var entityDescriptor = NopMappingSchema.GetEntityDescriptor(type);
+        var entityDescriptor = NopMappingSchema.GetEntityDescriptor(type_onkar);
 
         if (entityDescriptor is null)
             return [];
